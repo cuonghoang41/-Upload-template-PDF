@@ -1,0 +1,34 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Upload Template PDF",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Upload Template PDF"
+  },
+  "ui5AppDetails": {
+    "appId": "zuploadtemplatepdf"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_2FBB33A527F37F3F21A697A5F37EC7193CEE98D0_TM",
+    "semanticObject": "zuploadtmplpdf",
+    "action": "upload",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_2FBB33A527F37F3F21A697A5F37EC7193CEE98D0_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Upload Template PDF"
+      }
+    }
+  ]
+}
